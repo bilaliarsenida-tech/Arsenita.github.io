@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Arsenita Bilali | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin:0;
+    font-family:'Poppins', sans-serif;
+    background:#0f172a;
+    color:white;
+}
+
+/* HERO */
+.hero {
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+}
+
+.hero h1 {
+    font-size:48px;
+    animation:fadeIn 2s ease;
+}
+
+.hero p {
+    font-size:20px;
+    opacity:0.8;
+}
+
+.btn {
+    margin-top:20px;
+    padding:12px 25px;
+    background:#38bdf8;
+    border:none;
+    border-radius:25px;
+    color:black;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover {
+    transform:scale(1.1);
+}
+
+/* SECTION */
+.section {
+    padding:60px 10%;
+}
+
+.card {
+    background:#1e293b;
+    padding:20px;
+    border-radius:12px;
+    margin:15px 0;
+    transition:0.3s;
+}
+
+.card:hover {
+    transform:translateY(-5px);
+    box-shadow:0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* SKILLS */
+.skills span {
+    display:inline-block;
+    margin:5px;
+    padding:8px 12px;
+    background:#38bdf8;
+    color:black;
+    border-radius:8px;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {opacity:0; transform:translateY(20px);}
+    to {opacity:1; transform:translateY(0);}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="hero">
+    <h1>Arsenita Bilali</h1>
+    <p>Mathematics Lecturer | AI in Education | Cryptography</p>
+    <button class="btn" onclick="scrollToSection()">View Portfolio</button>
+</div>
+
+<div class="section" id="portfolio">
+
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+        Lecturer with 12+ years experience in Mathematics, specializing in Statistics, Algebra, and Cryptography.
+        Strong focus on AI integration in education and modern teaching methodologies.
+        </p>
+    </div>
+
+    <h2>Experience</h2>
+    <div class="card">
+        <p>University Lecturer – University of Shkodra (2012–Present)</p>
+        <p>Mathematics Teacher – Besëlidhja School (2013–Present)</p>
+    </div>
+
+    <h2>Skills</h2>
+    <div class="skills">
+        <span>Statistics</span>
+        <span>Cryptography</span>
+        <span>AI in Education</span>
+        <span>Data Analysis</span>
+        <span>C++</span>
+        <span>Java</span>
+    </div>
+
+    <h2>Contact</h2>
+    <div class="card">
+        <p>Email: arsenida@hotmail.com</p>
+        <p>Phone: +355 695 751 190</p>
+    </div>
+
+</div>
+
+<script>
+function scrollToSection() {
+    document.getElementById("portfolio").scrollIntoView({behavior:"smooth"});
+}
+</script>
+
+</body>
+</html>
